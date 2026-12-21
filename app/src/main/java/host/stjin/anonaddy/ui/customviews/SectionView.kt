@@ -201,6 +201,10 @@ class SectionView @JvmOverloads constructor(context: Context?, attrs: AttributeS
     }
 
     fun setSwitchChecked(boolean: Boolean) {
+        materialSwitch?.thumbIconDrawable = ContextCompat.getDrawable(
+            context!!,
+            if (boolean) R.drawable.ic_check else R.drawable.ic_close
+            )
         materialSwitch?.isChecked = boolean
     }
 
