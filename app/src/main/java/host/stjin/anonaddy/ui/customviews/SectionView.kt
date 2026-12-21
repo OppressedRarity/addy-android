@@ -49,7 +49,7 @@ class SectionView @JvmOverloads constructor(context: Context?, attrs: AttributeS
 
         CompoundButton.OnCheckedChangeListener { compoundButton, b ->
             materialSwitch?.thumbIconDrawable = ContextCompat.getDrawable(
-                context,
+                context!!,
                 if (b) R.drawable.ic_check else R.drawable.ic_close
                 )
             listener?.onCheckedChange(compoundButton, b)
