@@ -19,10 +19,10 @@ jobs:
         uses: gradle/actions/setup-gradle@v6
 
       - name: Build debug APK
-        run: ./gradlew assembleDebug
+        run: ./gradlew assembleGplaylessDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v7
         with:
           name: addy-debug-apk
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: app/build/outputs/apk/gplayless/debug/app-gplayless-debug.apk
